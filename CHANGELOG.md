@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.3
+
+- Fixed a typo in an error mesage.
+
 ## v0.2.2
 
 - Fixed `--remote` freezing while connecting to `HOST` on machines with an older OpenSSH: its background master connection kept the error output open, and xtcscope waited until the connection closed. Connection errors are now captured in a temporary file.

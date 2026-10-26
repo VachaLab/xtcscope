@@ -330,7 +330,7 @@ dependencies = [
 
 [[package]]
 name = "xtcscope-agent"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "clap",
  "molly",

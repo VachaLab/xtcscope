@@ -18,7 +18,7 @@ def viewer_words(viewer: str) -> list[str]:
 
     if shutil.which(words[0]) is None:
         raise XtcscopeError(
-            f"Viewer '{words[0]}' was not found; active the module "
+            f"Viewer '{words[0]}' was not found; activate the module "
             "or set the path with --viewer or XTCSCOPE_VIEWER.",
             EXIT_VIEWER,
         )

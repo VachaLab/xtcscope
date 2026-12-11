@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.0
+
+- Updated to qq v0.15.
+
 ## v0.2.3
 
 - Fixed a typo in an error mesage.

@@ -11,7 +11,7 @@ class Navigator:
         self.job = job
 
     @classmethod
-    def from_informer(cls, informer) -> "Navigator":
+    def from_informer(cls, informer) -> Navigator:
         """The navigator for an informer's job."""
         return cls(informer.job)
 

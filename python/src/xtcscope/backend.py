@@ -83,7 +83,7 @@ class Inspection:
         }
 
     @classmethod
-    def from_json(cls, data: dict[str, Any]) -> "Inspection":
+    def from_json(cls, data: dict[str, Any]) -> Inspection:
         """Rebuild an inspection from `to_json` output; KeyError or TypeError if malformed."""
         job = dict(data["job"])
         job["work_dir"] = Path(job["work_dir"])

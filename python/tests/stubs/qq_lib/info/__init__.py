@@ -18,7 +18,7 @@ class Informer:
         self.batch_system = SimpleNamespace(env_name=lambda: job["batch_system"])
 
     @classmethod
-    def from_job_id(cls, job_id: str) -> "Informer":
+    def from_job_id(cls, job_id: str) -> Informer:
         """The informer for `job_id`; only the fake job exists."""
         job = fake_job()
         if job_id != job["job_id"]:
@@ -26,6 +26,6 @@ class Informer:
         return cls(job)
 
     @classmethod
-    def from_file(cls, file: Path) -> "Informer":
+    def from_file(cls, file: Path) -> Informer:
         """The informer for an info file; every file describes the fake job."""
         return cls(fake_job())

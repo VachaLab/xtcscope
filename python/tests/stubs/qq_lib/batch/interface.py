@@ -9,7 +9,7 @@ class BatchInterface:
     """A batch system whose storage is shared when the fake job says so."""
 
     @classmethod
-    def from_str(cls, name: str) -> type["BatchInterface"]:
+    def from_str(cls, name: str) -> type[BatchInterface]:
         """Every name gives this class."""
         return cls
 
